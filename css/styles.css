@@ -176,6 +176,8 @@ a:hover{color:var(--link-color-hover)}
 .hv8:hover{transform:translateY(-8px) !important;box-shadow:0 20px 40px -12px rgba(37,99,235,0.28) !important;border-color:var(--accent-primary) !important;background-color:color-mix(in oklab, var(--accent-primary) 3%, white) !important;--ic-scale:1.15 !important;--ic-rot:-8deg !important}
 .hv9:hover{animation-play-state:paused !important}
 .hv10:hover{border-color:var(--accent-primary) !important;color:var(--accent-primary) !important;background-color:#fff !important}
+.hv-staff{transition:color .2s ease,background-color .2s ease,border-color .2s ease}
+.hv-staff:hover{background-color:var(--accent-primary) !important;color:#fff !important}
 .hv11:hover{filter:brightness(1.08) !important}
 
 /* leadership slogans shown automatically by js/main.js (same look as :hover) */
